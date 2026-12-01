@@ -12,7 +12,90 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Zakia =====
-[1]Zakia       |10:42:18 | 30-11-2026| dashboard ERROR: dashboard http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Zakia       |18:11:46 | 01-12-2026| login OK @myzakiaa | score=3640 rank=2204
+[1]Zakia       |18:11:46 | 01-12-2026| serverTime=2026-12-01T18:11:45.000Z local=2026-12-01T18:11:46.103Z
+--> [1]Zakia menjalankan: Claim Daily
+[1]Zakia       |18:11:47 | 01-12-2026| daily: OK +10 poin score=3650
+--> [1]Zakia menjalankan: Auto All Tasks (18 pending)
+[1]Zakia       |18:11:48 | 01-12-2026| [1/18] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127827439710428659
+[1]Zakia       |18:11:48 | 01-12-2026| delay 10s...
+[1]Zakia       |18:12:00 | 01-12-2026| [2/18] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127827650244925400
+[1]Zakia       |18:12:00 | 01-12-2026| delay 10s...
+[1]Zakia       |18:12:11 | 01-12-2026| [3/18] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127827773569332053
+[1]Zakia       |18:12:11 | 01-12-2026| delay 10s...
+[1]Zakia       |18:12:22 | 01-12-2026| [4/18] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127827808101535599
+[1]Zakia       |18:12:22 | 01-12-2026| delay 10s...
+[1]Zakia       |18:12:34 | 01-12-2026| [5/18] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127827697497883600
+[1]Zakia       |18:12:34 | 01-12-2026| delay 10s...
+[1]Zakia       |18:12:45 | 01-12-2026| [6/18] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127827795278119838
+[1]Zakia       |18:12:45 | 01-12-2026| delay 10s...
+[1]Zakia       |18:12:57 | 01-12-2026| [7/18] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127828031758078792
+[1]Zakia       |18:12:57 | 01-12-2026| delay 10s...
+[1]Zakia       |18:13:08 | 01-12-2026| [8/18] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127828037721005903
+[1]Zakia       |18:13:08 | 01-12-2026| delay 10s...
+[1]Zakia       |18:13:19 | 01-12-2026| [9/18] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127828132302704514
+[1]Zakia       |18:13:19 | 01-12-2026| delay 10s...
+[1]Zakia       |18:13:31 | 01-12-2026| [10/18] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127827873382111525
+[1]Zakia       |18:13:31 | 01-12-2026| delay 10s...
+[1]Zakia       |18:13:42 | 01-12-2026| [11/18] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127827933662112063
+[1]Zakia       |18:13:42 | 01-12-2026| delay 10s...
+[1]Zakia       |18:13:53 | 01-12-2026| [12/18] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127828240855105474
+[1]Zakia       |18:13:53 | 01-12-2026| delay 10s...
+[1]Zakia       |18:14:05 | 01-12-2026| [13/18] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127827986715530795
+[1]Zakia       |18:14:05 | 01-12-2026| delay 10s...
+[1]Zakia       |18:14:16 | 01-12-2026| [14/18] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127828161398553852
+[1]Zakia       |18:14:16 | 01-12-2026| delay 10s...
+[1]Zakia       |18:14:28 | 01-12-2026| [15/18] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127828322379637624
+[1]Zakia       |18:14:28 | 01-12-2026| delay 10s...
+[1]Zakia       |18:14:39 | 01-12-2026| [16/18] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127828181701407343
+[1]Zakia       |18:14:39 | 01-12-2026| delay 10s...
+[1]Zakia       |18:14:51 | 01-12-2026| [17/18] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127828469247511854
+[1]Zakia       |18:14:51 | 01-12-2026| delay 10s...
+[1]Zakia       |18:15:02 | 01-12-2026| [18/18] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/myzakiaa/status/2127828215011841142
+[1]Zakia       |18:15:02 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Zakia       |18:15:03 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/myzakiaa/status/2127828216806251008
+--> [1]Zakia menjalankan: Watch Anime
+[1]Zakia       |18:15:04 | 01-12-2026| watch: semua video sudah completed
+--> [1]Zakia menjalankan: Read Article
+[1]Zakia       |18:15:05 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Zakia       |18:15:06 | 01-12-2026| mint eligibility: {"userId":"1716313449410764800","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zakialiana-i5o","status":"submitted","revision":"0966892c-2d2e-4ac0-9978-c25113b
+[1]Zakia       |18:15:06 | 01-12-2026| news: semua artikel sudah dibaca
+--> [1]Zakia menjalankan: Quiz Anime
+--> [1]Zakia menjalankan: Music Missions (realtime, bisa lama!)
+[1]Zakia       |18:15:08 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Zakia       |18:15:08 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Zakia       |18:15:08 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Zakia       |18:15:08 | 01-12-2026| mission anime-completed-3: sudah diklaim
+--> [1]Zakia menjalankan: Claim Missions
+[1]Zakia       |18:15:08 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Zakia       |18:15:08 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Zakia       |18:15:08 | 01-12-2026| mission anime-completed-3: sudah diklaim
+--> [1]Zakia menjalankan: Check Eligibility
+
+--- eligibility [1]Zakia ---
+  @myzakiaa | score=3640 rank=2204
+  tasks    [####----------------] 4/22
+  mission  music-listens-10:      claimed
+  mission  music-minutes-30:      claimed
+  mission  anime-completed-3:     claimed
+  quiz     [?]
+  watch    [####################] 22/17
+  music    [#################---] 11/13
+  artikel  [####################] 35/35
+  mint: requirementsMet=false mintOpen=false discord=true
+
+--> [1]Zakia menjalankan: Read Manga
+[1]Zakia       |18:15:11 | 01-12-2026| manga: 0/13 chapter belum completed
+--> [1]Zakia menjalankan: Get Gift
+[1]Zakia       |18:15:13 | 01-12-2026| gift: 3/12 belum diterima
+[1]Zakia       |18:15:13 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zakia       |18:15:16 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Zakia       |18:15:18 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+--> [1]Zakia menjalankan: Setup Profile
+[1]Zakia       |18:15:21 | 01-12-2026| profile: bio="https://x.com/myzakiaa" fav=mony rewardAt=1791687868
+[1]Zakia       |18:15:21 | 01-12-2026| profile: bonus sudah diklaim, skip
+--> [1]Zakia menjalankan: Bind Wallet
+[1]Zakia       |18:15:21 | 01-12-2026| wallet: sudah terikat 4ujyhkbG2P... (solana)
 
 == RINGKASAN ==
-- Zakia: daily=- | tasks OK 0/0
+- Zakia: daily=claimed | tasks OK 19/19 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
